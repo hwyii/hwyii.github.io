@@ -635,6 +635,23 @@ button {
 .timeline-logo--wide {
   padding: 7px 5px;
 }
+.timeline-sub {
+  margin-top: 8px;
+  padding-left: 12px;
+  border-left: 2px solid var(--c-border);
+  font-family: var(--font-serif);
+  line-height: 1.45;
+}
+.timeline-sub-role {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--c-text-2);
+}
+.timeline-sub-terms {
+  display: block;
+  font-size: 0.77rem;
+  color: var(--c-text-3);
+}
 .timeline-summary {
   margin-top: 6px;
   font-family: var(--font-serif);

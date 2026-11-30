@@ -14,11 +14,13 @@
       <div class="timeline-body">
         <h3 class="timeline-org">{{ e.org }}</h3>
         <p class="timeline-role">{{ e.role }}{% if include.show_location and e.location %} · {{ e.location }}{% endif %}</p>
-        {%- if include.show_detail and e.note %}
-          <p class="timeline-people">{{ e.note }}</p>
-        {%- endif %}
         {%- if e.people %}
           <p class="timeline-people">{{ e.people_label }}: {% for p in e.people %}{% unless forloop.first %}{% if forloop.last %} &amp; {% else %}, {% endif %}{% endunless %}{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% endfor %}</p>
+        {%- endif %}
+        {%- if include.show_detail and e.teaching %}
+          {%- for t in e.teaching %}
+            <p class="timeline-sub"><span class="timeline-sub-role">{{ t.course }} · Teaching Assistant</span><span class="timeline-sub-terms">{{ t.terms }}</span></p>
+          {%- endfor %}
         {%- endif %}
         {%- if include.show_detail and e.summary %}
           <p class="timeline-summary">{{ e.summary }}</p>
