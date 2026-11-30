@@ -42,6 +42,15 @@ nav_order: 4
     margin-top: 0.45rem;
   }
 
+  .other-subtitle {
+    margin: 1.1rem 0 0.4rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+  }
+
   .award-row {
     display: flex;
     justify-content: space-between;
@@ -163,20 +172,7 @@ nav_order: 4
 
 <div class="other-page">
 
-<h3 class="other-section-title">Posters<span class="title-emoji" aria-hidden="true">🖼️</span></h3>
-
-<div class="entry-list">
-  <div class="entry-item">
-    <img class="entry-logo entry-logo--wide" src="{{ '/assets/img/venues/aistats.svg' | relative_url }}" alt="" aria-hidden="true">
-    <div class="entry-info">
-      <span class="entry-name">AISTATS 2026</span>
-      <span class="entry-detail">Tangier, Morocco</span>
-    </div>
-    <span class="entry-date">May 2026</span>
-  </div>
-</div>
-
-<h3 class="other-section-title">Invited Talks<span class="title-emoji" aria-hidden="true">🎤</span></h3>
+<h3 class="other-section-title">Talks &amp; Posters<span class="title-emoji" aria-hidden="true">🎤</span></h3>
 
 <div class="entry-list">
   <div class="entry-item">
@@ -187,9 +183,19 @@ nav_order: 4
     </div>
     <span class="entry-date">Nov 2026</span>
   </div>
+  <div class="entry-item">
+    <img class="entry-logo entry-logo--wide" src="{{ '/assets/img/venues/aistats.svg' | relative_url }}" alt="" aria-hidden="true">
+    <div class="entry-info">
+      <span class="entry-name">AISTATS 2026</span>
+      <span class="entry-detail">Poster · Tangier, Morocco</span>
+    </div>
+    <span class="entry-date">May 2026</span>
+  </div>
 </div>
 
-<h3 class="other-section-title">Awards<span class="title-emoji" aria-hidden="true">🏆</span></h3>
+<h3 class="other-section-title">Awards &amp; Service<span class="title-emoji" aria-hidden="true">🏆</span></h3>
+
+<p class="other-subtitle">Awards</p>
 
 <div class="other-list">
   <ul>
@@ -208,7 +214,7 @@ nav_order: 4
   </ul>
 </div>
 
-<h3 class="other-section-title">Professional Service<span class="title-emoji" aria-hidden="true">🤝</span></h3>
+<p class="other-subtitle">Service</p>
 
 <div class="other-list">
   <ul>

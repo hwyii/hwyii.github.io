@@ -1,0 +1,8 @@
+{% assign data = site.data.experience %}
+{% for g in data.groups %}
+  {% assign items = data.entries | where: "group", g.id %}
+  <section class="timeline-group" aria-labelledby="timeline-group-{{ g.id }}">
+    <h2 class="timeline-group-title" id="timeline-group-{{ g.id }}">{{ g.title }}<span class="title-emoji" aria-hidden="true">{{ g.emoji }}</span></h2>
+    {% include academic-timeline.liquid entries=items show_location=true show_detail=true %}
+  </section>
+{% endfor %}

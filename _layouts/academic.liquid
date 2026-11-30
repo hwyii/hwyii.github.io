@@ -44,13 +44,6 @@
           </li>
           <li>
             <a
-              href="{{ '/#news' | relative_url }}"
-              data-section-link="news"
-              >News</a
-            >
-          </li>
-          <li>
-            <a
               href="{{ '/#publications' | relative_url }}"
               data-section-link="publications"
               {% if page.url == '/publications/' %}
@@ -91,14 +84,6 @@
       <span class="palette-name">Cocoa</span>
       <button
         type="button"
-        class="palette-dot palette-espresso"
-        data-palette="espresso"
-        aria-label="Espresso dark palette"
-        aria-pressed="false"
-        title="Espresso"
-      ></button>
-      <button
-        type="button"
         class="palette-dot palette-cocoa"
         data-palette="cocoa"
         aria-label="Cocoa palette"
@@ -107,11 +92,19 @@
       ></button>
       <button
         type="button"
-        class="palette-dot palette-ink"
-        data-palette="ink"
-        aria-label="Ink paper and navy palette"
+        class="palette-dot palette-grass"
+        data-palette="grass"
+        aria-label="Grass palette"
         aria-pressed="false"
-        title="Ink"
+        title="Grass"
+      ></button>
+      <button
+        type="button"
+        class="palette-dot palette-espresso"
+        data-palette="espresso"
+        aria-label="Espresso palette"
+        aria-pressed="false"
+        title="Espresso"
       ></button>
     </div>
   </body>

@@ -1,0 +1,96 @@
+# Education, internships, and teaching. One source for the homepage timeline and the full Experience page.
+# home: true  -> shown on the homepage timeline (ordered by home_order, newest first)
+# kind        -> small label under the date (homepage only)
+# note        -> extra muted line (e.g. individual terms), shown on the full pages only
+
+groups:
+  - id: education
+    title: Education
+    emoji: "🎓"
+  - id: internships
+    title: Internship Experience
+    emoji: "💼"
+  - id: teaching
+    title: Teaching Experience
+    emoji: "🍎"
+
+entries:
+  # Education
+  - group: education
+    org: Michigan State University
+    logo: /assets/img/venues/msu.svg
+    role: Ph.D. in Statistics and Computer Science
+    people_label: Advisors
+    people:
+      - { name: Yue Xing, url: "https://sites.google.com/site/xingyuecuhk/" }
+      - { name: Jiliang Tang, url: "https://www.cse.msu.edu/~tangjili/index.html" }
+    period: 2024 – present
+    kind: Education
+    home: true
+    home_order: 2
+  - group: education
+    org: University of Science and Technology of China
+    logo: /assets/img/venues/ustc.svg
+    role: B.S. in Statistics
+    people_label: Advisor
+    people:
+      - { name: Yaning Yang, url: "https://bs.ustc.edu.cn/english/profile-88.html" }
+    period: 2020 – 2024
+    kind: Education
+    home: true
+    home_order: 3
+
+  # Internships
+  - group: internships
+    org: Amazon AGI
+    logo: /assets/img/company/amazon.svg
+    logo_class: amazon
+    role: Applied Scientist Intern
+    location: Arlington, VA
+    people_label: Mentors
+    people:
+      - { name: Giuseppe Vietri, url: "https://www.giuseppevietri.com/" }
+      - { name: Dionysis Manousakas, url: "https://www.cl.cam.ac.uk/~dm754/" }
+      - { name: Dmitriy Bespalov, url: "https://github.com/dbespalov" }
+    summary: Studied how LLM reasoning holds up when inputs or model weights are perturbed.
+    paper_status: Paper · Under review
+    paper_title: "Correlated Across Models, Decoupled Within: Input- and Weight-Space Robustness in LLM Mathematical Reasoning"
+    period: Jun – Aug 2026
+    kind: Industry Research
+    home: true
+    home_order: 1
+  - group: internships
+    org: Articuler AI
+    logo: /assets/img/company/articuler.png
+    role: Generative AI Development Intern
+    location: San Francisco, CA
+    period: Jun – Aug 2024
+  - group: internships
+    org: Elven
+    logo: /assets/img/company/elven.png
+    role: Data Engineering Intern
+    location: Singapore
+    period: Jan – May 2024
+  - group: internships
+    org: City University of Hong Kong Shenzhen Research Institute
+    logo: /assets/img/venues/cityu.svg
+    logo_class: wide
+    role: Summer Research Intern
+    location: Shenzhen
+    people_label: Advisor
+    people:
+      - { name: Min Xie, url: "https://www.cityu.edu.hk/adse/minxie.htm" }
+    period: Jun – Sep 2023
+
+  # Teaching
+  - group: teaching
+    org: Michigan State University
+    logo: /assets/img/venues/msu.svg
+    role: "STT 200: Statistical Methods · Teaching Assistant"
+    period: 2024 – 2026
+    note: Fall 2024 · Spring 2025 · Fall 2026
+  - group: teaching
+    org: University of Science and Technology of China
+    logo: /assets/img/venues/ustc.svg
+    role: "Linear Algebra (B1) · Teaching Assistant"
+    period: Spring 2023

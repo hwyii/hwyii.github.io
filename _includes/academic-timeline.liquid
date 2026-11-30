@@ -1,0 +1,32 @@
+{%- comment -%}
+  Timeline list. Params: entries (array), show_kind, show_location, show_detail (booleans).
+{%- endcomment -%}
+<ol class="timeline">
+  {%- for e in include.entries %}
+    <li class="timeline-item">
+      <div class="timeline-when">
+        {%- if e.periods %}{% for p in e.periods %}<time>{{ p }}</time>{% endfor %}{% else %}<time>{{ e.period }}</time>{% endif %}
+        {%- if include.show_kind and e.kind %}<span class="timeline-kind">{{ e.kind }}</span>{% endif %}
+      </div>
+      <div class="timeline-rail">
+        <img class="timeline-logo{% if e.logo_class %} timeline-logo--{{ e.logo_class }}{% endif %}" src="{{ e.logo | relative_url }}" alt="" aria-hidden="true">
+      </div>
+      <div class="timeline-body">
+        <h3 class="timeline-org">{{ e.org }}</h3>
+        <p class="timeline-role">{{ e.role }}{% if include.show_location and e.location %} · {{ e.location }}{% endif %}</p>
+        {%- if include.show_detail and e.note %}
+          <p class="timeline-people">{{ e.note }}</p>
+        {%- endif %}
+        {%- if e.people %}
+          <p class="timeline-people">{{ e.people_label }}: {% for p in e.people %}{% unless forloop.first %}{% if forloop.last %} &amp; {% else %}, {% endif %}{% endunless %}{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% endfor %}</p>
+        {%- endif %}
+        {%- if include.show_detail and e.summary %}
+          <p class="timeline-summary">{{ e.summary }}</p>
+        {%- endif %}
+        {%- if include.show_detail and e.paper_title %}
+          <p class="timeline-paper"><span class="timeline-paper-label">{{ e.paper_status }}</span>{{ e.paper_title }}</p>
+        {%- endif %}
+      </div>
+    </li>
+  {%- endfor %}
+</ol>
