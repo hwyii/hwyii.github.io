@@ -11,6 +11,8 @@ nav_order: 2
 
 <!-- Bibsearch Feature -->
 
+<p class="pub-note">*Bold indicates first or co-first authorship.</p>
+
 <div class="publications">
 
 {% bibliography --template academic-bib %}

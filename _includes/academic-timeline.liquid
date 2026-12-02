@@ -25,8 +25,8 @@
         {%- if include.show_detail and e.summary %}
           <p class="timeline-summary">{{ e.summary }}</p>
         {%- endif %}
-        {%- if include.show_detail and e.paper_title %}
-          <p class="timeline-paper"><span class="timeline-paper-label">{{ e.paper_status }}</span>{{ e.paper_title }}</p>
+        {%- if include.show_detail and e.note %}
+          <p class="timeline-note">{{ e.note }}</p>
         {%- endif %}
       </div>
     </li>

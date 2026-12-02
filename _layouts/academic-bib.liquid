@@ -3,9 +3,9 @@
 <article class="pub-card" id="{{ entry.key }}">
   <div class="pub-badges">
     {% if entry.abbr %}
-      <span class="tag {% if entry.abbr == 'arXiv' %}tag-venue{% else %}tag-conference{% endif %}">
+      <span class="tag {% if entry.abbr == 'arXiv' or entry.abbr == 'Manuscripts' %}tag-venue{% else %}tag-conference{% endif %}">
         {{- entry.abbr -}}
-        {%- unless entry.abbr == 'arXiv' or entry.abbr == 'Web Dev' %} {{ entry.year }}{% endunless -%}
+        {%- unless entry.abbr == 'arXiv' or entry.abbr == 'Manuscripts' or entry.abbr == 'Web Dev' %} {{ entry.year }}{% endunless -%}
       </span>
     {% endif %}
     {% if entry.abbr == 'Web Dev' and entry.url -%}
