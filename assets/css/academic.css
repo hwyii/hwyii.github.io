@@ -679,6 +679,9 @@ button {
   font-family: var(--font-serif);
   line-height: 1.45;
 }
+.timeline-sub + .timeline-sub {
+  margin-top: 1px;
+}
 .timeline-sub::before {
   content: "";
   position: absolute;

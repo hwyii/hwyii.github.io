@@ -211,6 +211,12 @@ nav_order: 4
         <span class="entry-date">2024</span>
       </div>
     </li>
+    <li>
+      <div class="award-row">
+        <span><a href="https://news.ustc.edu.cn/info/1047/86937.htm">First Prize, National Finals of Cesim Elite China (Peak Time) Business Simulation</a></span>
+        <span class="entry-date">2024</span>
+      </div>
+    </li>
   </ul>
 </div>
 

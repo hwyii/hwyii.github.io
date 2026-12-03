@@ -1,7 +1,7 @@
 # Education, internships, and teaching. One source for the homepage timeline and the full Experience page.
 # home: true  -> shown on the homepage timeline (ordered by home_order, newest first)
 # kind        -> small label under the date (homepage only)
-# teaching    -> teaching-assistant sub-items under an education entry (full Experience page only)
+# roles       -> TA / RA sub-items (label + terms) under an education entry (full Experience page only)
 
 groups:
   - id: education
@@ -21,9 +21,11 @@ entries:
     people:
       - { name: Yue Xing, url: "https://sites.google.com/site/xingyuecuhk/" }
       - { name: Jiliang Tang, url: "https://www.cse.msu.edu/~tangjili/index.html" }
-    teaching:
-      - course: "STT 200: Statistical Methods"
+    roles:
+      - label: "STT 200: Statistical Methods · Teaching Assistant"
         terms: Fall 2024 · Spring 2025 · Fall 2026
+      - label: "Research Assistant"
+        terms: Summer 2025 · Fall 2025 · Spring 2026
     period: 2024 – present
     kind: Education
     home: true
@@ -35,8 +37,8 @@ entries:
     people_label: Advisor
     people:
       - { name: Yaning Yang, url: "https://bs.ustc.edu.cn/english/profile-88.html" }
-    teaching:
-      - course: "Linear Algebra (B1)"
+    roles:
+      - label: "Linear Algebra (B1) · Teaching Assistant"
         terms: Spring 2023
     period: 2020 – 2024
     kind: Education

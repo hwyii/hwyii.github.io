@@ -17,9 +17,9 @@
         {%- if e.people %}
           <p class="timeline-people">{{ e.people_label }}: {% for p in e.people %}{% unless forloop.first %}{% if forloop.last %} &amp; {% else %}, {% endif %}{% endunless %}{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% endfor %}</p>
         {%- endif %}
-        {%- if include.show_detail and e.teaching %}
-          {%- for t in e.teaching %}
-            <p class="timeline-sub"><span class="timeline-sub-role">{{ t.course }} · Teaching Assistant</span><span class="timeline-sub-terms">{{ t.terms }}</span></p>
+        {%- if include.show_detail and e.roles %}
+          {%- for t in e.roles %}
+            <p class="timeline-sub"><span class="timeline-sub-role">{{ t.label }}</span><span class="timeline-sub-terms">{{ t.terms }}</span></p>
           {%- endfor %}
         {%- endif %}
         {%- if include.show_detail and e.summary %}
