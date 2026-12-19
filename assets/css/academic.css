@@ -464,6 +464,12 @@ button {
   color: var(--c-text-3);
   background: var(--c-bg-2);
 }
+.pub-affil {
+  margin-top: 3px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--c-accent);
+}
 .pub-link {
   background: var(--c-accent-bg);
 }
@@ -720,7 +726,7 @@ button {
   color: var(--c-accent);
 }
 .timeline-group + .timeline-group {
-  margin-top: 48px;
+  margin-top: 34px;
 }
 .timeline-group-title {
   margin-bottom: 20px;

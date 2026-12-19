@@ -53,6 +53,12 @@
     {%- endfor -%}
   </div>
   {% if entry.journal or entry.booktitle %}
-    <div class="pub-venue">{{ entry.journal | default: entry.booktitle }}, {{ entry.year }}</div>
+    <div class="pub-venue">{{ entry.journal | default: entry.booktitle }}{% unless entry.hideyear %}, {{ entry.year }}{% endunless %}</div>
+  {% endif %}
+  {% if entry.note %}
+    <div class="pub-affil">
+      {%- if entry.notelogo %}<img class="org-logo org-logo-amazon" src="{{ entry.notelogo | relative_url }}" alt="">{% endif -%}
+      {{ entry.note }}
+    </div>
   {% endif %}
 </article>

@@ -57,7 +57,7 @@ entries:
       - { name: Giuseppe Vietri, url: "https://www.giuseppevietri.com/" }
       - { name: Dionysis Manousakas, url: "https://www.cl.cam.ac.uk/~dm754/" }
       - { name: Dmitriy Bespalov, url: "https://github.com/dbespalov" }
-    note: First-author paper under review
+    note: First-author paper committed to NAACL 2027
     period: Jun – Aug 2026
     kind: Industry Research
     home: true
