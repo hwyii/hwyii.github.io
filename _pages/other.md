@@ -2,7 +2,7 @@
 layout: academic-page
 title: Other
 permalink: /other/
-description: Presentations, awards, professional service, and travel footprints.
+description: Presentations, awards, professional service, creative projects, and travel.
 nav: true
 nav_order: 4
 ---
@@ -40,6 +40,10 @@ nav_order: 4
 
   .other-list li + li {
     margin-top: 0.45rem;
+  }
+
+  .project-list li + li {
+    margin-top: 0.8rem;
   }
 
   .other-subtitle {
@@ -113,8 +117,32 @@ nav_order: 4
   }
 
   .travel-map-block {
-    width: 92%;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0;
+  }
+
+  .interest-description {
+    margin: 0 0 0.8rem;
+    color: var(--c-text-2);
+    font-size: 0.94rem;
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  .project-awards {
+    margin: 0.15rem 0 0;
+    color: var(--global-text-color-light);
+    font-family: var(--font-serif);
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+
+  .project-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
   }
 
   .travel-map-description {
@@ -228,10 +256,26 @@ nav_order: 4
   </ul>
 </div>
 
-<h3 class="other-section-title">Travel Footprints<span class="title-emoji" aria-hidden="true">🗺️</span></h3>
+<h3 class="other-section-title">Personal Projects<span class="title-emoji" aria-hidden="true">✨</span></h3>
 
-<div class="travel-map-block">
-<p class="travel-map-description">A map of places I have explored.</p>
+<p class="interest-description">I enjoy building side projects.</p>
+
+<div class="other-list project-list">
+  <ul>
+    <li>
+      <div class="project-row">
+        <div>
+          <strong><a href="https://mp.weixin.qq.com/s/kirbXPsOJGJEb_m4kxt8CA">CS PhD Application Assistant</a></strong>
+          <span class="entry-detail"> · Datawhale AI Summer Camp</span>
+        </div>
+        <span class="entry-date">2024</span>
+      </div>
+      <p class="project-awards">Outstanding Project Award · Best Innovation Award</p>
+    </li>
+    <li>
+      <strong>Travel Footprints</strong>
+      <div class="travel-map-block">
+      <p class="travel-map-description">Here's a map of the places I've visited!</p>
 
 <iframe
   id="travel-footprints-map"
@@ -241,6 +285,9 @@ nav_order: 4
   loading="lazy"
   referrerpolicy="no-referrer"
 ></iframe>
+      </div>
+    </li>
+  </ul>
 </div>
 
 <script>
