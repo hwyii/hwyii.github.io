@@ -280,7 +280,7 @@ nav_order: 4
 <iframe
   id="travel-footprints-map"
   class="travel-map-frame"
-  src="{{ '/assets/travel-map/index.html' | relative_url }}?embed=1"
+  src="{{ '/assets/travel-map/index.html' | relative_url }}?embed=1&amp;v=point-size-2"
   title="Weiyi He's travel footprints"
   loading="lazy"
   referrerpolicy="no-referrer"
